@@ -1,5 +1,5 @@
-# مشروع ريان وليد: الرياضيات
+# Rayan Waleed's Project: Math Demo
 
-درس تفاعلي للصف الخامس الابتدائي لغات (الترم الأول): Units 3 & 4 الضرب والقسمة المطولة، مع امتحان قصير وشهادة تقدير.
+An interactive Grade 5 math lesson (Primary Language Schools, Term 1): Units 3 & 4, multiplication and long division, with a short exam and a certificate.
 
-فكرة وتنفيذ: ريان وليد.
+Idea and project by Rayan Waleed.
